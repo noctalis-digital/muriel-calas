@@ -78,7 +78,7 @@ Quand une pensée vous éloigne du jeu, nommez-la simplement : « tiens, je pe
 
 ### Ramenez votre attention sur un point d’appui
 
-Choisissez un repère concret pour revenir à l’instant présent : votre respiration, vos appuis, le ballon, une consigne simple du plan de jeu. Associé à une expiration lente, ce point d’appui devient un réflexe pour vous recentrer.
+Choisissez un repère concret pour revenir à l’instant présent : votre respiration, vos appuis, le ballon, une consigne simple du plan de jeu, ou un geste qui vous parle, synonyme de reconcentration. Associé à une expiration lente, ce point d’appui devient un réflexe pour vous recentrer.
 
 ### Revenez au plan de jeu, ou construisez-en un nouveau
 
@@ -98,7 +98,7 @@ Un accompagnement peut être utile si :
 - vous avez du mal à vous adapter quand le plan initial ne fonctionne pas ;
 - vous voulez améliorer votre lecture du jeu et vos prises de décision.
 
-Ce travail concerne aussi les entraîneurs, éducateurs et arbitres, qui doivent garder leur lucidité dans des situations parfois très tendues.
+Ce travail concerne aussi les entraîneurs, éducateurs et arbitres, qui doivent garder leur lucidité dans des situations parfois très tendues, et dans des moments décisifs.
 
 ## Questions fréquentes
 

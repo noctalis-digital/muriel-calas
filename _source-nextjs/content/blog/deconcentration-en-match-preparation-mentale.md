@@ -1,5 +1,5 @@
 ---
-title: "« Je me déconcentre très vite en plein match » : comment retrouver votre attention"
+title: "« Je me déconcentre très vite en plein match » : comment retrouver votre attention"
 metaTitle: "Déconcentration en match : retrouver votre attention"
 description: "Passes ratées, mauvais placement, attention trop brève : comment la préparation mentale aide à comprendre votre déconcentration et à la travailler."
 excerpt: "Depuis quelque temps, votre attention ne tient plus : vous ratez des passes, vous êtes mal placé, vous sortez vite de votre match. Les pistes pour en trouver l’origine et retrouver votre pleine efficacité."
@@ -51,13 +51,13 @@ La déconcentration peut avoir toutes sortes d’origines. Le but est de trouver
 
 **Des enjeux qui augmentent**, et la pression qui va avec.
 
-## 4. Ce que la préparation mentale peut apporter
+## 4. Ce que la préparation mentale apporte
 
 Voici quelques pistes de ce que nous pouvons travailler ensemble pour retrouver votre pleine efficacité :
 
 - **chercher l’origine de votre déconcentration**, parmi tout ce qui peut entrer en jeu, pour trouver ce qui vous concerne vraiment ;
 - **rediscuter de vos objectifs et de votre organisation** en tenant compte de ce qui a été soulevé, pour réajuster l’ensemble et retrouver sérénité et calme, plus propices à la concentration ;
-- **apprendre à vous connaître et vous appuyer dessus** : détecter les sentinelles, ces signaux que votre corps et votre cerveau vous envoient. À partir de là, vous travaillez à chaque entraînement la réaction que vous souhaitez avoir à la place de celle que vous avez, en vous appuyant sur des ressentis, des sensations, des mots, des informations auditives, tout ce qui vous est propre et propre à la situation. Vous renforcez ainsi vos compétences et votre confiance ;
+- **apprendre à vous connaître et vous appuyer dessus** : détecter les sentinelles, ces indicateurs personnels de difficulté, ce qui vous fait vous déconcentrer : un bruit, un échec, une situation particulière qui dégrade votre réaction, votre geste, votre jeu. À partir de là, vous travaillez à chaque entraînement la réaction que vous souhaitez avoir à la place de celle que vous avez, en vous appuyant sur des ressentis, des sensations, des mots, des informations auditives, tout ce qui vous est propre et propre à la situation. Vous renforcez ainsi vos compétences et votre confiance ;
 - **travailler votre disponibilité physique** : en apprenant à vous relâcher, à souffler correctement et régulièrement, vous remettez le curseur de disponibilité physique à zéro pour continuer votre travail. Vos émotions n’en seront que plus disponibles aussi ;
 - **travailler l’attention** dans différentes situations et à différents degrés, en fonction de vos besoins et de votre progression ;
 - **vous entraîner en visualisation**, en utilisant les différents types de répétitions mentales pour progresser et maintenir votre concentration en compétition.
@@ -72,7 +72,7 @@ Après chaque match ou entraînement, notez les moments où vous avez décroché
 
 ### Repérez vos sentinelles
 
-Quels signaux précèdent vos décrochages ? Une pensée qui part ailleurs, une sensation de lourdeur, un regard qui se fixe, un agacement. Plus vous les repérez tôt, plus vous pouvez agir avant de sortir du match.
+Qu’est-ce qui vous fait décrocher ? Un bruit, un échec, une situation particulière qui dégrade votre réaction, votre geste, votre jeu. Plus vous les repérez tôt, plus vous pouvez agir avant de sortir du match.
 
 ### Soufflez à chaque arrêt de jeu
 
@@ -108,9 +108,9 @@ Oui, la concentration fluctue naturellement. Ce qui doit alerter, c’est un cha
 
 Oui, c’est même l’une des causes les plus fréquentes : fatigue physique, manque de sommeil, période d’examens ou fatigue nerveuse. C’est pourquoi le premier travail consiste à chercher l’origine.
 
-### Qu’est-ce que les « sentinelles » ?
+### Qu’est-ce que les « sentinelles » ?
 
-Ce sont les signaux que votre corps et votre cerveau vous envoient avant un décrochage : une sensation, une pensée, une émotion. Apprendre à les repérer permet d’agir plus tôt.
+Ce sont vos indicateurs personnels de difficulté : ce qui vous fait vous déconcentrer, comme un bruit, un échec ou une situation particulière qui dégrade votre réaction, votre geste, votre jeu. Apprendre à les repérer permet d’agir plus tôt.
 
 ### Comment la visualisation aide-t-elle la concentration ?
 

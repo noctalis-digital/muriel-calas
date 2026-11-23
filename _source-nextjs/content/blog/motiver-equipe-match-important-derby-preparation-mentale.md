@@ -30,7 +30,7 @@ Votre rôle est donc moins de « gonfler » vos joueurs que de leur apporter d
 
 ## 2. Les situations que vous reconnaîtrez peut-être
 
-- votre discours d’avant-match est plein de « il faut » et de « on doit » ;
+- votre discours d’avant-match est plein de « il faut » et de « on doit » ;
 - certains joueurs sont surexcités, d’autres semblent figés ;
 - les premières minutes sont brouillonnes, avec des fautes inhabituelles ;
 - l’équipe s’énerve vite face à l’adversaire ou à l’arbitrage ;
@@ -39,7 +39,7 @@ Votre rôle est donc moins de « gonfler » vos joueurs que de leur apporter d
 
 ## 3. Pourquoi cela arrive
 
-**Les injonctions.** « Il faut gagner », « on ne doit pas perdre » : ces formulations orientent l’attention vers le résultat et la peur de l’échec, plutôt que vers ce que les joueurs maîtrisent.
+**Les injonctions.** « Il faut gagner », « on ne doit pas perdre » : ces formulations orientent l’attention vers le résultat et la peur de l’échec, plutôt que vers ce que les joueurs maîtrisent.
 
 **Le stress n’agit pas de la même façon chez tous.** Il peut exciter ou figer selon les personnes. Certains joueurs, eux, sont calmes et confiants, et restent dans leur bulle. Un discours unique ne convient pas à tout le monde.
 
@@ -107,7 +107,7 @@ Ce type de rencontre se prépare aussi en amont : quelques séances avant l’�
 
 Pas forcément. Vos joueurs ressentent déjà l’enjeu. Un discours trop intense peut ajouter de la pression. Mieux vaut des repères clairs, un ton calme et des consignes centrées sur ce que l’équipe maîtrise.
 
-### Pourquoi éviter les « il faut » et les « on doit » ?
+### Pourquoi éviter les « il faut » et les « on doit » ?
 
 Ces injonctions orientent l’attention vers le résultat et la peur de l’échec. Formuler les consignes en termes d’actions à réaliser et de qualités à utiliser aide les joueurs à rester concentrés sur leur jeu.
 

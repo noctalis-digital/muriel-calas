@@ -26,10 +26,11 @@ On pense souvent la performance en termes d’entraînement : plus de séances,
 
 Une indisponibilité physique augmente aussi le risque d’indisponibilité émotionnelle. Quand vous êtes fatigué, vos émotions peuvent être exacerbées : vous êtes plus irritable, plus sensible, moins patient, moins lucide. Récupérer, c’est donc aussi préserver votre équilibre mental.
 
-La récupération a plusieurs aspects. Les deux principaux sont le sommeil et la micro-sieste :
+La récupération a plusieurs aspects. Les trois principaux sont le sommeil, la micro-sieste et la respiration-relâchement à l’entraînement et en compétition :
 
 - **le sommeil** contribue à une bonne santé, notamment musculaire et immunitaire, et à des capacités cognitives de meilleure qualité : attention, mémoire, prise de décision ;
-- **la micro-sieste** permet de retrouver de l’énergie pour la journée, ainsi que ces mêmes capacités cognitives.
+- **la micro-sieste** permet de retrouver de l’énergie pour la journée, ainsi que ces mêmes capacités cognitives ;
+- **la respiration-relâchement**, à l’entraînement et en compétition, permet de récupérer à chaque temps mort et de garder votre disponibilité physique.
 
 ## 2. Les situations que vous reconnaîtrez peut-être
 
@@ -58,8 +59,8 @@ La récupération a plusieurs aspects. Les deux principaux sont le sommeil et la
 La préparation mentale vous aide à faire de la récupération un véritable outil. Ensemble, nous pouvons travailler à :
 
 - **déterminer votre heure idéale d’endormissement** ainsi que le nombre d’heures de sommeil dont vous avez besoin, selon les périodes si nécessaire ;
-- **créer votre routine d’endormissement**, pour un sommeil le plus récupérateur possible ;
 - **construire votre rétroplanning**, de la fin de votre journée jusqu’à l’heure du coucher, pour respecter les périodes où vous avez davantage besoin de sommeil et organiser tout ce que vous avez à faire, sans stress ;
+- **créer votre routine d’endormissement**, pour un sommeil le plus récupérateur possible ;
 - **automatiser les moments de récupération physique** à chaque temps mort lors de vos entraînements, pour que vous le fassiez aussi en compétition. Vous gardez ainsi votre disponibilité physique ;
 - **récupérer grâce à une micro-sieste guidée** dès que vous disposez de 20 minutes : à la pause repas, dans les transports en commun, ou tout simplement quand vous en ressentez le besoin.
 
@@ -121,6 +122,6 @@ Oui. J’accompagne les sportifs à Narbonne et en Occitanie, en présentiel ou 
 
 ## En résumé
 
-La récupération physique fait partie de la stratégie de performance. Le sommeil et la micro-sieste en sont les deux piliers : ils soutiennent votre santé, votre lucidité et votre équilibre émotionnel.
+La récupération physique fait partie de la stratégie de performance. Le sommeil, la micro-sieste et la respiration-relâchement en sont les trois piliers : ils soutiennent votre santé, votre lucidité et votre équilibre émotionnel.
 
 Une chambre adaptée, une routine du soir, moins d’écrans, des micro-siestes et des temps morts bien utilisés : autant de repères pour rester disponible, physiquement et mentalement, tout au long de la saison.
