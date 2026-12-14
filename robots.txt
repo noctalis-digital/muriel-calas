@@ -2,5 +2,5 @@ User-Agent: *
 Allow: /
 Disallow: /api/
 
-Host: https://www.muriel-calas.fr
-Sitemap: https://www.muriel-calas.fr/sitemap.xml
+Host: https://muriel-calas.fr
+Sitemap: https://muriel-calas.fr/sitemap.xml

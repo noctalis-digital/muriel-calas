@@ -2,10 +2,10 @@
 Options -MultiViews
 RewriteEngine On
 
-# Une seule adresse : https://www.muriel-calas.fr (HTTPS et www forcés)
+# Une seule adresse : https://muriel-calas.fr (HTTPS forcé, www redirigé vers la racine, comme GitHub Pages)
 RewriteCond %{SERVER_PORT} 80 [OR]
-RewriteCond %{HTTP_HOST} ^muriel-calas\.fr$ [NC]
-RewriteRule ^(.*)$ https://www.muriel-calas.fr/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} ^www\.muriel-calas\.fr$ [NC]
+RewriteRule ^(.*)$ https://muriel-calas.fr/$1 [R=301,L]
 
 # Anciennes adresses du site précédent
 RewriteRule ^accueil/?$ / [R=301,L]

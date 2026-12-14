@@ -7,7 +7,7 @@
 export const site = {
   name: "Muriel Calas",
   role: "Préparatrice mentale",
-  url: "https://www.muriel-calas.fr",
+  url: "https://muriel-calas.fr",
   locale: "fr_FR",
   tagline: "Apprendre à maîtriser ce qui dépend de vous",
   description:    "Préparation mentale pour sportifs, étudiants et encadrants : stress, pression, émotions, confiance. À Narbonne, en Occitanie et en visio partout en France.",  /**
