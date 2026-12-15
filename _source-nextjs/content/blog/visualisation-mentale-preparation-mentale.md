@@ -28,7 +28,7 @@ Avec les mots, les sensations et les repères de l’athlète, je monte ce scrip
 
 ## 2. Comment ça marche ?
 
-De nombreuses recherches menées ces dernières années montrent que le cerveau active en grande partie les mêmes zones lorsqu’on vit réellement une situation, par le mouvement, et lorsqu’on l’imagine, sans mouvement. Pour lui, la différence est mince.
+De nombreuses recherches menées ces dernières années montrent que le cerveau active les mêmes zones lorsqu’on vit réellement une situation, par le mouvement, et lorsqu’on l’imagine, sans mouvement. Pour lui, il n’y a pas de différence.
 
 C’est ce phénomène que l’on utilise pour permettre au sportif de s’entraîner quel que soit l’endroit où il se trouve, la météo ou ses contraintes du moment.
 
@@ -78,7 +78,7 @@ Vous devez donner une conférence devant des dizaines de personnes, et vous n’
 
 Il imaginait donc aussi les façons de s’adapter à la difficulté et à l’imprévu. Cela lui a été très utile en finale du 200 m papillon des Jeux olympiques de Pékin, en 2008, quand ses lunettes se sont remplies d’eau.
 
-Pour voir comment la visualisation s’applique aux examens, vous pouvez lire [Étudiants : comment gérer le stress de l’examen ?](/blog/stress-examen-etudiants-preparation-mentale). Pour son rôle dans la concentration, [« Je me déconcentre très vite en plein match » : comment retrouver votre attention](/blog/deconcentration-en-match-preparation-mentale).
+Pour voir comment la visualisation s’applique aux examens, vous pouvez lire [Étudiants : comment gérer le stress de l’examen ?](/blog/stress-examen-etudiants-preparation-mentale). Pour son rôle dans la concentration, [« Je me déconcentre très vite en plein match » : comment retrouver votre attention](/blog/deconcentration-en-match-preparation-mentale).
 
 ## 6. Quand se faire accompagner ?
 
@@ -114,6 +114,6 @@ Oui. J’accompagne les sportifs, les entraîneurs et les étudiants à Narbonne
 
 ## En résumé
 
-La visualisation mentale, c’est la construction d’un scénario personnel que l’on fait jouer au cerveau. Parce que le cerveau fait peu de différence entre vivre une situation et l’imaginer, elle permet de s’entraîner partout, à condition d’être précise et réaliste, en s’appuyant sur les cinq sens.
+La visualisation mentale, c’est la construction d’un scénario personnel que l’on fait jouer au cerveau. Parce que le cerveau ne fait pas de différence entre vivre une situation et l’imaginer, elle permet de s’entraîner partout, à condition d’être précise et réaliste, en s’appuyant sur les cinq sens.
 
 Imagerie mentale, répétition de perfectionnement ou de performance : chaque forme répond à un objectif. Elle est accessible à tous, sportifs, étudiants, entraîneurs ou professionnels, pour vivre de façon fluide et efficace les situations qui comptent.
