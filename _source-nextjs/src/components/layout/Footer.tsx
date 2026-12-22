@@ -100,7 +100,8 @@ export function Footer() {
           <p>
             © {year} Muriel Calas · Créé sous le soleil de Narbonne par{" "}
             <a
-              href="https://noctalis.digital"
+              href="https://noctalis.digital/fr/agence-communication/narbonne"
+              title="Noctalis, agence de communication et création de site internet à Narbonne"
               target="_blank"
               rel="noopener"
               className="text-paper underline decoration-clay-light/60 underline-offset-4 hover:decoration-clay-light"

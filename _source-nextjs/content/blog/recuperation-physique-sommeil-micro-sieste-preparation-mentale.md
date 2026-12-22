@@ -5,8 +5,8 @@ description: "Coups de mou, fatigue qui s’installe : comment organiser votre 
 excerpt: "Des coups de mou dans la journée, une fatigue qui s’installe plusieurs jours : la récupération fait partie de la performance. Les repères pour mieux dormir, utiliser la micro-sieste et récupérer à chaque temps mort."
 date: "2026-11-19T09:00:00+01:00"
 categories: ["Sport", "Préparation mentale", "Conseils"]
-cover: "/images/recuperation-physique-sommeil-micro-sieste-sportif.jpg"
-coverAlt: "Sportive allongée sur un banc de vestiaire, les yeux fermés et la tête posée sur une serviette, en pleine micro-sieste à côté de son sac de sport"
+cover: "/images/preparatrice-mentale-intervention-vestiaire-recuperation-sportifs.jpg"
+coverAlt: "Muriel Calas, préparatrice mentale, explique la gestion de la pression au paperboard à de jeunes sportifs assis dans le vestiaire de leur club"
 status: "publie"
 cta:
   title: "Vous voulez mieux récupérer ?"

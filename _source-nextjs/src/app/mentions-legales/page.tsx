@@ -35,7 +35,12 @@ export default function MentionsLegalesPage() {
 
       <h2>Conception et réalisation</h2>
       <p>
-        Noctalis — <a href="https://noctalis.digital">noctalis.digital</a>
+        Site conçu et développé par{" "}
+        <a href="https://noctalis.digital/fr/agence-communication/narbonne">Noctalis, agence de communication à Narbonne</a>.
+        <br />
+        <a href="https://noctalis.digital/fr/expertises/creation-site-internet">Création de site internet</a> ·{" "}
+        <a href="https://noctalis.digital/fr/realisations/muriel-calas">Découvrir le projet Muriel Calas</a> ·{" "}
+        <a href="https://noctalis.digital">noctalis.digital</a>
       </p>
 
       <h2>Propriété intellectuelle</h2>
@@ -44,7 +49,7 @@ export default function MentionsLegalesPage() {
         mention contraire. Toute reproduction, même partielle, est soumise à autorisation préalable.
       </p>
       <p>
-        Crédits photos : portrait © Muriel Calas. Photographies d’illustration issues de banques d’images libres de
+        Crédits photos : portrait et photos d’intervention © Muriel Calas. Photographies d’illustration issues de banques d’images libres de
         droits (StockSnap, Rawpixel — licence CC0) et du site précédent.
       </p>
 
