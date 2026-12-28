@@ -25,6 +25,8 @@ export type PostMeta = {
   categories: string[];
   cover: string;
   coverAlt: string;
+  /** Point focal de la couverture (CSS object-position), ex. "50% 27%". */
+  coverPosition?: string;
   readingTime: number;
   status: "publie" | "a-paraitre";
   cta?: { title: string; text: string; points?: string[] };

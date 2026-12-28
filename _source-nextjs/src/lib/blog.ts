@@ -31,6 +31,7 @@ function readFile(file: string): { meta: PostMeta; content: string } {
     categories: Array.isArray(data.categories) ? data.categories.map(String) : [],
     cover: String(data.cover ?? "/images/piste-couloirs.jpg"),
     coverAlt: String(data.coverAlt ?? ""),
+    coverPosition: data.coverPosition ? String(data.coverPosition) : undefined,
     readingTime: Math.max(1, Math.ceil(words / 180)),
     status: data.status === "publie" ? "publie" : "a-paraitre",
     cta: data.cta,

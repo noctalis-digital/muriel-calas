@@ -91,7 +91,15 @@ export default async function ArticlePage(props: PageProps<"/blog/[slug]">) {
 
         <div className="wrap">
           <div className="hero-media relative aspect-[16/10] overflow-hidden rounded-[var(--radius-card)] bg-sand md:aspect-[21/9]">
-            <Image src={post.cover} alt={post.coverAlt} fill preload sizes="(min-width: 1280px) 80rem, 100vw" className="object-cover" />
+            <Image
+              src={post.cover}
+              alt={post.coverAlt}
+              fill
+              preload
+              sizes="(min-width: 1280px) 80rem, 100vw"
+              className="object-cover"
+              style={post.coverPosition ? { objectPosition: post.coverPosition } : undefined}
+            />
           </div>
         </div>
 
